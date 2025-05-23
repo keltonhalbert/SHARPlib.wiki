@@ -1,1 +1,1 @@
-Welcome to the SHARPlib wiki!
+* [About SHARPlib/FAQ](https://github.com/keltonhalbert/SHARPlib/wiki/About-SHARPlib)
